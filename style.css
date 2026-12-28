@@ -10,3 +10,4 @@ textarea{width:100%;margin-top:18px;resize:vertical;background:#08101e;font-size
 div{display:flex;justify-content:space-between;margin:8px 0 18px}input{width:23px;height:23px;accent-color:#73e5cc;vertical-align:middle}
 footer{color:#b9c7db;font-size:17px;margin-top:18px}.login{max-width:500px}.login section{grid-template-columns:repeat(3,1fr)}
 hr{margin:26px 0;border:1px solid #354560}h2{font-size:24px}#ip{width:12em;height:54px;font:inherit;padding:8px;border-radius:10px;margin:8px 0}#probe{margin:8px}
+details{background:#1b293d;border-radius:16px;padding:14px}summary{cursor:pointer;color:#73e5cc}#code{width:min(100%,18em);height:54px;font:inherit;padding:8px;border-radius:10px;margin:8px 0}#sound{height:26px;width:26px}

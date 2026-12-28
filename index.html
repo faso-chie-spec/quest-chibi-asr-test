@@ -1,16 +1,17 @@
 <!doctype html>
 <html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>Quest 音声入力テスト</title><link rel="stylesheet" href="./style.css">
-<main><small>QUEST　/　CHIBI-ASR</small><h1>日本語の音声認識</h1>
+<title>Quest 音声チャット</title><link rel="stylesheet" href="./style.css">
+<main><small>QUEST　/　CHIBI-ASR　＋　OSC</small><h1>日本語チャット</h1>
+<details open><summary id="connection">PCに接続</summary>
+<label>PCのIPv4 <input id="ip" inputmode="decimal" autocomplete="off" placeholder="192.168.x.x"></label><br>
+<label>接続コード <input id="code" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="PCに表示された24桁"></label>
+<button id="probe">接続を確認</button>
+<p id="result" role="status">PCで Start_Pages_OSC.cmd を起動してください。</p></details>
 <p id="status" role="status">準備中…</p>
 <section><button id="start" disabled>録音開始</button><button id="stop" disabled>録音停止</button></section>
-<textarea aria-label="認識結果" rows="3" autocomplete="off" spellcheck="false" placeholder="ここに認識結果が表示されます"></textarea>
-<div><button id="clear" disabled>クリア</button><span id="count"></span></div>
-<footer>最長15秒。初回は約30 MBを取得します。音声と文字はこの端末内で処理し、VRChatには投稿しません。</footer>
-<hr><h2>PCへの接続テスト</h2>
-<label>家庭内PCのIPv4 <input id="ip" inputmode="decimal" autocomplete="off" placeholder="192.168.x.x"></label>
-<button id="probe">接続を確認</button>
-<p id="result" role="status">PCで確認用サーバーを起動してから押してください。</p>
-<footer>指定したPCのポート5444に確認リクエストだけを送ります。</footer>
-</main><script type="module" src="./app.js"></script><script type="module" src="./probe.js"></script></html>
+<textarea aria-label="送信内容" rows="3" autocomplete="off" spellcheck="false" placeholder="認識結果を確認してから送信してください。手入力もできます。"></textarea>
+<div><label><input type="checkbox" id="sound" checked> 通知音</label><span id="count"></span></div>
+<section><button id="clear" disabled>クリア</button><button id="send" disabled>VRChatへ送信</button></section>
+<footer>録音は最長15秒。音声は端末内で処理します。送信時だけ本文を暗号化してPCに渡します。PCからQuestへのOSCは平文です。表示は折り返しを含め最大9行です。</footer>
+</main><script type="module" src="./chat.js"></script></html>
